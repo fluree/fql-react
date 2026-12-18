@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "console-polyfill": "^0.2.3",
-    "glob": "^7.1.2",
+    "glob": "^14.0.6",
     "hoist-non-react-statics": "^1.2.0"
   },
   "devDependencies": {
